@@ -1,15 +1,14 @@
 {
- "comandos": 68,
- "modulos": 26,
+ "comandos": 61,
+ "modulos": 24,
  "lista": [
   "automations",
-  "biblioteca",
   "central",
-  "cloud",
   "compartilhar",
   "customization",
   "extensions_market",
   "faccao_fivem",
+  "ferramentas",
   "fists",
   "gestor_emojis",
   "giveaways",
@@ -18,7 +17,6 @@
   "local_tasks",
   "loja",
   "mercado",
-  "plan_payment",
   "protection",
   "rendimentos",
   "resumo_semanal",
@@ -29,7 +27,7 @@
   "wardogs",
   "youtube"
  ],
- "linhas": 183076,
- "testes": 906,
+ "linhas": 171431,
+ "testes": 904,
  "atualizado": "2026-12-29"
 }
