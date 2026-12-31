@@ -1,8 +1,9 @@
 {
  "comandos": 61,
- "modulos": 24,
+ "modulos": 25,
  "lista": [
   "automations",
+  "banner_privacy",
   "central",
   "compartilhar",
   "customization",
@@ -27,7 +28,7 @@
   "wardogs",
   "youtube"
  ],
- "linhas": 172929,
- "testes": 929,
- "atualizado": "2026-12-30"
+ "linhas": 174456,
+ "testes": 935,
+ "atualizado": "2026-12-31"
 }
